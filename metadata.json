@@ -1,0 +1,6 @@
+{
+  "name": "CREATING MY OWN TUTORIAL",
+  "description": "Aplicación interactiva y gamificada de KETSI Learning Center para crear tutoriales e instrucciones en inglés (Nivel A2) utilizando conectores, verbos en imperativo y advertencias de seguridad.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
